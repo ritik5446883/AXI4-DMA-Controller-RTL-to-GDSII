@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(28Dec2026:20:34:55):( xrun -sv -uvm -access +rwc -svseed 12345 -coverage all -covtest uvm_random_12345 -f ../../filelists/dma_uvm_random.f -top tb_dma_uvm_random +UVM_TESTNAME=dma_random_uvm_test +UVM_VERBOSITY=UVM_LOW -l ../../sim/dma_uvm_random.log )&&(./xcelium.d/env.d/env.history.28Dec2026_20_34_55)

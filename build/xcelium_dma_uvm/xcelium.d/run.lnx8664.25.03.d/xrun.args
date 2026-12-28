@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-sv
+-uvm
+-access
++rwc
+-f
+../../filelists/dma_uvm.f
+-top
+tb_dma_uvm
++UVM_TESTNAME=dma_axil_smoke_test
++UVM_VERBOSITY=UVM_LOW
+-l
+../../sim/dma_uvm_smoke.log

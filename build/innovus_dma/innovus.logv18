@@ -1,0 +1,581 @@
+[12/28 22:53:28      0s] 
+[12/28 22:53:28      0s] Cadence Innovus(TM) Implementation System.
+[12/28 22:53:28      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/28 22:53:28      0s] 
+[12/28 22:53:28      0s] Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+[12/28 22:53:28      0s] Options:	-init ../../physical/scripts/view_final_layout.tcl 
+[12/28 22:53:28      0s] Date:		Mon Dec 28 22:53:28 2026
+[12/28 22:53:28      0s] Host:		lfserver1.iith.ac.in (x86_64 w/Linux 5.14.0-503.11.1.el9_5.x86_64) (2cores*112cpus*AMD EPYC 7513 32-Core Processor 512KB)
+[12/28 22:53:28      0s] OS:		Red Hat Enterprise Linux 9.5 (Plow)
+[12/28 22:53:28      0s] 
+[12/28 22:53:28      0s] License:
+[12/28 22:53:28      0s] 		[22:53:28.427954] Configured Lic search path (21.01-s002): 5280@14.139.1.126:1717@14.139.1.126
+
+[12/28 22:53:31      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[12/28 22:53:31      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[12/28 22:53:41     10s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+[12/28 22:53:43     12s] @(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+[12/28 22:53:43     12s] @(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+[12/28 22:53:43     12s] @(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+[12/28 22:53:43     12s] @(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+[12/28 22:53:43     12s] @(#)CDS: CPE v21.19-s026
+[12/28 22:53:43     12s] @(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+[12/28 22:53:43     12s] @(#)CDS: OA 22.60-p087 Thu Feb  9 09:35:26 2023
+[12/28 22:53:43     12s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[12/28 22:53:43     12s] @(#)CDS: RCDB 11.15.0
+[12/28 22:53:43     12s] @(#)CDS: STYLUS 21.12-s019_1 (12/20/2022 05:13 PST)
+[12/28 22:53:43     12s] @(#)CDS: SystemPlanner-21.18-10439 (21.18) (2023-03-01 15:40:03+0800)
+[12/28 22:53:43     12s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_3726865_lfserver1.iith.ac.in_buser24_QPFO86.
+
+[12/28 22:53:43     12s] Change the soft stacksize limit to 0.2%RAM (515 mbytes). Set global soft_stack_size_limit to change the value.
+[12/28 22:53:45     13s] 
+[12/28 22:53:45     13s] **INFO:  MMMC transition support version v31-84 
+[12/28 22:53:45     13s] 
+[12/28 22:53:45     13s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[12/28 22:53:45     13s] <CMD> suppressMessage ENCEXT-2799
+[12/28 22:53:45     13s] <CMD> getVersion
+[12/28 22:53:45     13s] [INFO] Loading PVS 20.11 fill procedures
+[12/28 22:53:45     14s] Sourcing file "../../physical/scripts/view_final_layout.tcl" ...
+[12/28 22:53:45     14s] <CMD> restoreDesign /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat axi_dma_top
+[12/28 22:53:45     14s] #% Begin load design ... (date=12/28 22:53:45, mem=947.7M)
+[12/28 22:53:46     14s] Loading design 'axi_dma_top' saved by 'Innovus' '21.19-s058_1' on 'Mon Dec 28 22:38:12 2026'.
+[12/28 22:53:46     14s] % Begin Load MMMC data ... (date=12/28 22:53:46, mem=949.4M)
+[12/28 22:53:46     14s] % End Load MMMC data ... (date=12/28 22:53:46, total cpu=0:00:00.0, real=0:00:00.0, peak res=950.2M, current mem=950.2M)
+[12/28 22:53:46     14s] 
+[12/28 22:53:46     14s] Loading LEF file /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/libs/lef/technology.tlef ...
+[12/28 22:53:46     14s] 
+[12/28 22:53:46     14s] Loading LEF file /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/libs/lef/tcbn28hpcplusbwp30p140.lef ...
+[12/28 22:53:46     14s] Set DBUPerIGU to M2 pitch 270.
+[12/28 22:53:46     15s] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/libs/lef/tcbn28hpcplusbwp30p140.lef at line 272138.
+[12/28 22:53:46     15s] **WARN: (IMPLF-200):	Pin 'I' in macro 'ANTENNABWP30P140' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[12/28 22:53:46     15s] Type 'man IMPLF-200' for more detail.
+[12/28 22:53:46     15s] 
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[12/28 22:53:46     15s] Loading view definition file from /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/viewDefinition.tcl
+[12/28 22:53:46     15s] Reading LIB_TT timing library '/App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib' ...
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'TAPCELLBWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'OD18DCAP64BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'OD18DCAP32BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'OD18DCAP16BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'FILL8BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'FILL64BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'FILL4BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'FILL3BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'FILL32BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'FILL2BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'FILL16BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP8BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP64BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP4BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP32BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'DCAP16BWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'BOUNDARY_RIGHTBWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'BOUNDARY_LEFTBWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:03     33s] **WARN: (TECHLIB-302):	No function defined for cell 'ANTENNABWP30P140'. The cell will only be used for analysis. (File /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn28hpcplusbwp30p140_180a/tcbn28hpcplusbwp30p140tt0p9v25c_ccs.lib)
+[12/28 22:54:05     34s] Read 1054 cells in library 'tcbn28hpcplusbwp30p140tt0p9v25c_ccs' 
+[12/28 22:54:05     34s] Ending "PreSetAnalysisView" (total cpu=0:00:19.5, real=0:00:19.0, peak res=1442.8M, current mem=1021.4M)
+[12/28 22:54:05     34s] *** End library_loading (cpu=0.33min, real=0.32min, mem=250.0M, fe_cpu=0.58min, fe_real=0.62min, fe_mem=1256.9M) ***
+[12/28 22:54:05     34s] % Begin Load netlist data ... (date=12/28 22:54:05, mem=1021.4M)
+[12/28 22:54:05     34s] *** Begin netlist parsing (mem=1256.9M) ***
+[12/28 22:54:05     34s] Created 1054 new cells from 1 timing libraries.
+[12/28 22:54:05     34s] Reading netlist ...
+[12/28 22:54:05     34s] Backslashed names will retain backslash and a trailing blank character.
+[12/28 22:54:05     34s] Reading verilogBinary netlist '/data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/vbin/axi_dma_top.v.bin'
+[12/28 22:54:05     34s] 
+[12/28 22:54:05     34s] *** Memory Usage v#1 (Current mem = 1268.875M, initial mem = 485.945M) ***
+[12/28 22:54:05     34s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=1268.9M) ***
+[12/28 22:54:05     34s] % End Load netlist data ... (date=12/28 22:54:05, total cpu=0:00:00.1, real=0:00:00.0, peak res=1067.5M, current mem=1067.5M)
+[12/28 22:54:05     34s] Set top cell to axi_dma_top.
+[12/28 22:54:05     34s] Hooked 1054 DB cells to tlib cells.
+[12/28 22:54:05     34s] Ending "BindLib:" (total cpu=0:00:00.2, real=0:00:00.0, peak res=1084.1M, current mem=1084.1M)
+[12/28 22:54:05     34s] Starting recursive module instantiation check.
+[12/28 22:54:05     34s] No recursion found.
+[12/28 22:54:05     34s] Building hierarchical netlist for Cell axi_dma_top ...
+[12/28 22:54:05     34s] *** Netlist is unique.
+[12/28 22:54:05     34s] Setting Std. cell height to 1800 DBU (smallest netlist inst).
+[12/28 22:54:05     34s] ** info: there are 1107 modules.
+[12/28 22:54:05     34s] ** info: there are 4164 stdCell insts.
+[12/28 22:54:05     34s] 
+[12/28 22:54:05     34s] *** Memory Usage v#1 (Current mem = 1304.289M, initial mem = 485.945M) ***
+[12/28 22:54:05     34s] *info: set bottom ioPad orient R0
+[12/28 22:54:05     34s] **WARN: (IMPFP-3961):	The techSite 'dcore' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/28 22:54:05     34s] Type 'man IMPFP-3961' for more detail.
+[12/28 22:54:05     34s] **WARN: (IMPFP-3961):	The techSite 'ccore' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/28 22:54:05     34s] Type 'man IMPFP-3961' for more detail.
+[12/28 22:54:05     34s] 
+[12/28 22:54:05     34s] Honor LEF defined pitches for advanced node
+[12/28 22:54:05     34s] Start create_tracks
+[12/28 22:54:05     34s] Set Shrink Factor to 0.90000
+[12/28 22:54:05     35s] Loading preference file /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/gui.pref.tcl ...
+[12/28 22:54:05     35s] ##  Process: 28            (User Set)               
+[12/28 22:54:05     35s] ##     Node: (not set)                           
+[12/28 22:54:05     35s] 
+##  Check design process and node:  
+##  Design tech node is not set.
+
+[12/28 22:54:05     35s] Applying the recommended capacitance filtering threshold values for 28nm process node: total_c_th=0, relative_c_th=1 and coupling_c_th=0.1.
+[12/28 22:54:05     35s] 	These values will be used by all post-route extraction engines, including TQuantus, IQuantus and Quantus QRC extraction.
+[12/28 22:54:05     35s] 	Capacitance filtering mode(-capFilterMode option of the setExtractRCMode) is 'relAndCoup' for all engines.
+[12/28 22:54:05     35s] 	The accuracy mode for postRoute effortLevel low extraction will be set to 'high'.
+[12/28 22:54:05     35s] 	Default value for EffortLevel(-effortLevel option of the setExtractRCMode) in postRoute extraction mode will be 'medium' if Quantus QRC technology file is specified else 'low'.
+[12/28 22:54:05     35s] **WARN: (IMPOPT-3602):	The specified path group name reg2reg is not defined.
+[12/28 22:54:05     35s] Type 'man IMPOPT-3602' for more detail.
+[12/28 22:54:05     35s] Effort level <high> specified for reg2reg path_group
+[12/28 22:54:05     35s] Slack adjustment of -0 applied on reg2reg path_group
+[12/28 22:54:05     35s] Slack adjustment of -0 applied on <default> path group
+[12/28 22:54:05     35s] **WARN: (IMPOPT-3602):	The specified path group name tdgp_reg2reg_default is not defined.
+[12/28 22:54:05     35s] Type 'man IMPOPT-3602' for more detail.
+[12/28 22:54:05     35s] Effort level <high> specified for tdgp_reg2reg_default path_group
+[12/28 22:54:05     35s] Slack adjustment of -0 applied on tdgp_reg2reg_default path_group
+[12/28 22:54:05     35s] **WARN: (IMPTCM-77):	Option "-drouteStartIteration" for command setNanoRouteMode is obsolete and will be removed in a future release. The obsolete option still works in this release but to avoid this warning and to ensure compatibility with future releases, remove the obsolete option from your script.
+[12/28 22:54:05     35s] #WARNING (NRIF-90) Option setNanoRouteMode -routeBottomRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -bottomRoutingLayer instead.
+[12/28 22:54:05     35s] #WARNING (NRIF-91) Option setNanoRouteMode -routeTopRoutingLayer is obsolete. It will continue to work for the current release. To ensure compatibility with future releases, use option setDesignMode -topRoutingLayer instead.
+[12/28 22:54:05     35s] AAE_INFO: switching -siAware from false to true ...
+[12/28 22:54:05     35s] AAE_INFO: The setting is changed from false to true in setDelayCalMode -SIAware
+[12/28 22:54:05     35s] Change floorplan default-technical-site to 'core'.
+[12/28 22:54:05     35s] Extraction setup Delayed 
+[12/28 22:54:05     35s] *Info: initialize multi-corner CTS.
+[12/28 22:54:06     35s] Ending "SetAnalysisView" (total cpu=0:00:00.2, real=0:00:01.0, peak res=1084.1M, current mem=1080.8M)
+[12/28 22:54:06     35s] Tech dependent Parameter, Build TLibAnalyzer for: cellAreaConsiderPadding
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[12/28 22:54:06     35s] Summary for sequential cells identification: 
+[12/28 22:54:06     35s]   Identified SBFF number: 303
+[12/28 22:54:06     35s]   Identified MBFF number: 0
+[12/28 22:54:06     35s]   Identified SB Latch number: 0
+[12/28 22:54:06     35s]   Identified MB Latch number: 0
+[12/28 22:54:06     35s]   Not identified SBFF number: 0
+[12/28 22:54:06     35s]   Not identified MBFF number: 0
+[12/28 22:54:06     35s]   Not identified SB Latch number: 0
+[12/28 22:54:06     35s]   Not identified MB Latch number: 0
+[12/28 22:54:06     35s]   Number of sequential cells which are not FFs: 75
+[12/28 22:54:06     35s] Total number of combinational cells: 627
+[12/28 22:54:06     35s] Total number of sequential cells: 378
+[12/28 22:54:06     35s] Total number of tristate cells: 7
+[12/28 22:54:06     35s] Total number of level shifter cells: 0
+[12/28 22:54:06     35s] Total number of power gating cells: 0
+[12/28 22:54:06     35s] Total number of isolation cells: 0
+[12/28 22:54:06     35s] Total number of power switch cells: 0
+[12/28 22:54:06     35s] Total number of pulse generator cells: 0
+[12/28 22:54:06     35s] Total number of always on buffers: 0
+[12/28 22:54:06     35s] Total number of retention cells: 0
+[12/28 22:54:06     35s] Total number of physical cells: 42
+[12/28 22:54:06     35s] List of usable buffers: BUFFD0P7BWP30P140 BUFFD0BWP30P140 BUFFD12BWP30P140 BUFFD16BWP30P140 BUFFD1BWP30P140 BUFFD1P5BWP30P140 BUFFD20BWP30P140 BUFFD24BWP30P140 BUFFD2BWP30P140 BUFFD3BWP30P140 BUFFD4BWP30P140 BUFFD6BWP30P140 BUFFD8BWP30P140 CKBD1BWP30P140 CKBD0BWP30P140 CKBD12BWP30P140 CKBD16BWP30P140 CKBD20BWP30P140 CKBD24BWP30P140 CKBD2BWP30P140 CKBD3BWP30P140 CKBD4BWP30P140 CKBD6BWP30P140 CKBD8BWP30P140 DCCKBD12BWP30P140 DCCKBD16BWP30P140 DCCKBD20BWP30P140 DCCKBD4BWP30P140 DCCKBD8BWP30P140 DEL025D1BWP30P140 GBUFFD1BWP30P140 GBUFFD3BWP30P140 GBUFFD2BWP30P140 GBUFFD4BWP30P140 GBUFFD8BWP30P140 GBUFFMCOD2BWP30P140 GBUFFMCOD1BWP30P140 GBUFFMCOD4BWP30P140 GBUFFMCOD3BWP30P140 GBUFFMCOD8BWP30P140
+[12/28 22:54:06     35s] Total number of usable buffers: 40
+[12/28 22:54:06     35s] List of unusable buffers:
+[12/28 22:54:06     35s] Total number of unusable buffers: 0
+[12/28 22:54:06     35s] List of usable inverters: CKND1BWP30P140 CKND0BWP30P140 CKND12BWP30P140 CKND16BWP30P140 CKND20BWP30P140 CKND24BWP30P140 CKND2BWP30P140 CKND3BWP30P140 CKND4BWP30P140 CKND6BWP30P140 CKND8BWP30P140 DCCKND12BWP30P140 DCCKND16BWP30P140 DCCKND20BWP30P140 DCCKND4BWP30P140 DCCKND8BWP30P140 GINVD2BWP30P140 GINVD1BWP30P140 GINVD4BWP30P140 GINVD3BWP30P140 GINVD8BWP30P140 GINVMCOD1BWP30P140 GINVMCOD2BWP30P140 GINVMCOD4BWP30P140 GINVMCOD3BWP30P140 GINVMCOD8BWP30P140 INVD0P7BWP30P140 INVD0BWP30P140 INVD12BWP30P140 INVD15BWP30P140 INVD16BWP30P140 INVD18BWP30P140 INVD1BWP30P140 INVD2BWP30P140 INVD1P5BWP30P140 INVD20BWP30P140 INVD21BWP30P140 INVD24BWP30P140 INVD32BWP30P140 INVD3BWP30P140 INVD4BWP30P140 INVD6BWP30P140 INVD8BWP30P140 INVD9BWP30P140
+[12/28 22:54:06     35s] Total number of usable inverters: 44
+[12/28 22:54:06     35s] List of unusable inverters:
+[12/28 22:54:06     35s] Total number of unusable inverters: 0
+[12/28 22:54:06     35s] List of identified usable delay cells: DEL050MD1BWP30P140 DEL075MD1BWP30P140 DEL100MD1BWP30P140 DEL150MD1BWP30P140 DEL200MD1BWP30P140 DEL250MD1BWP30P140
+[12/28 22:54:06     35s] Total number of identified usable delay cells: 6
+[12/28 22:54:06     35s] List of identified unusable delay cells:
+[12/28 22:54:06     35s] Total number of identified unusable delay cells: 0
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] TimeStamp Deleting Cell Server Begin ...
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] TimeStamp Deleting Cell Server End ...
+[12/28 22:54:06     35s] Ending "Cell type marking" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1376.1M, current mem=1376.1M)
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[12/28 22:54:06     35s] Summary for sequential cells identification: 
+[12/28 22:54:06     35s]   Identified SBFF number: 303
+[12/28 22:54:06     35s]   Identified MBFF number: 0
+[12/28 22:54:06     35s]   Identified SB Latch number: 0
+[12/28 22:54:06     35s]   Identified MB Latch number: 0
+[12/28 22:54:06     35s]   Not identified SBFF number: 0
+[12/28 22:54:06     35s]   Not identified MBFF number: 0
+[12/28 22:54:06     35s]   Not identified SB Latch number: 0
+[12/28 22:54:06     35s]   Not identified MB Latch number: 0
+[12/28 22:54:06     35s]   Number of sequential cells which are not FFs: 75
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] Trim Metal Layers:
+[12/28 22:54:06     35s]  Visiting view : VIEW_TT
+[12/28 22:54:06     35s]    : PowerDomain = none : Weighted F : unweighted  = 4.10 (1.000) with rcCorner = 0
+[12/28 22:54:06     35s]    : PowerDomain = none : Weighted F : unweighted  = 3.60 (1.000) with rcCorner = -1
+[12/28 22:54:06     35s]  Visiting view : VIEW_TT
+[12/28 22:54:06     35s]    : PowerDomain = none : Weighted F : unweighted  = 4.10 (1.000) with rcCorner = 0
+[12/28 22:54:06     35s]    : PowerDomain = none : Weighted F : unweighted  = 3.60 (1.000) with rcCorner = -1
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] TimeStamp Deleting Cell Server Begin ...
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] TimeStamp Deleting Cell Server End ...
+[12/28 22:54:06     35s] Reading floorplan file - /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/axi_dma_top.fp.gz (mem = 1579.7M).
+[12/28 22:54:06     35s] % Begin Load floorplan data ... (date=12/28 22:54:06, mem=1376.9M)
+[12/28 22:54:06     35s] *info: reset 4812 existing net BottomPreferredLayer and AvoidDetour
+[12/28 22:54:06     35s] Deleting old partition specification.
+[12/28 22:54:06     35s] Set FPlanBox to (0 0 184410 180200)
+[12/28 22:54:06     35s] **WARN: (IMPFP-3961):	The techSite 'dcore' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/28 22:54:06     35s] Type 'man IMPFP-3961' for more detail.
+[12/28 22:54:06     35s] **WARN: (IMPFP-3961):	The techSite 'ccore' has no related standard cells in the LEF/OA library. The calculations for this site type cannot be made unless standard cell models of this type exist in the LEF/OA library. Ignore this warning if the SITE is not used by the library. Alternatively, remove the SITE definition for the LEF/OA library to avoid this message.
+[12/28 22:54:06     35s] Type 'man IMPFP-3961' for more detail.
+[12/28 22:54:06     35s] 
+[12/28 22:54:06     35s] Honor LEF defined pitches for advanced node
+[12/28 22:54:06     35s] Start create_tracks
+[12/28 22:54:06     35s]  ... processed partition successfully.
+[12/28 22:54:06     35s] Reading binary special route file /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/axi_dma_top.fp.spr.gz (Created by Innovus v21.19-s058_1 on Mon Dec 28 22:38:11 2026, version: 1)
+[12/28 22:54:06     35s] Ending "Read special route file" (total cpu=0:00:00.0, real=0:00:00.0, peak res=1376.9M, current mem=1376.9M)
+[12/28 22:54:06     35s] There are 11 nets with weight being set
+[12/28 22:54:06     35s] There are 11 nets with bottomPreferredRoutingLayer being set
+[12/28 22:54:06     35s] There are 11 nets with avoidDetour being set
+[12/28 22:54:06     35s] Extracting standard cell pins and blockage ...... 
+[12/28 22:54:06     35s] Pin and blockage extraction finished
+[12/28 22:54:06     35s] % End Load floorplan data ... (date=12/28 22:54:06, total cpu=0:00:00.1, real=0:00:00.0, peak res=1378.7M, current mem=1378.7M)
+[12/28 22:54:06     35s] Reading congestion map file /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/axi_dma_top.route.congmap.gz ...
+[12/28 22:54:06     35s] % Begin Load SymbolTable ... (date=12/28 22:54:06, mem=1379.6M)
+[12/28 22:54:06     35s] Suppress "**WARN ..." messages.
+[12/28 22:54:06     35s] routingBox: (0 0) (184410 180200)
+[12/28 22:54:06     35s] coreBox:    (10260 10000) (174150 170200)
+[12/28 22:54:06     35s] Un-suppress "**WARN ..." messages.
+[12/28 22:54:06     35s] % End Load SymbolTable ... (date=12/28 22:54:06, total cpu=0:00:00.1, real=0:00:00.0, peak res=1379.6M, current mem=1379.6M)
+[12/28 22:54:06     35s] Loading place ...
+[12/28 22:54:06     35s] % Begin Load placement data ... (date=12/28 22:54:06, mem=1379.6M)
+[12/28 22:54:06     35s] Reading placement file - /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/axi_dma_top.place.gz.
+[12/28 22:54:06     35s] ** Reading stdCellPlacement_binary (Created by Innovus v21.19-s058_1 on Mon Dec 28 22:38:11 2026, version# 2) ...
+[12/28 22:54:06     35s] Read Views for adaptive view pruning ...
+[12/28 22:54:06     35s] Read 0 views from Binary DB for adaptive view pruning
+[12/28 22:54:06     35s] *** Checked 2 GNC rules.
+[12/28 22:54:06     35s] *** applyConnectGlobalNets disabled.
+[12/28 22:54:06     35s] *** Completed restorePlace (cpu=0:00:00.0 real=0:00:00.0 mem=1580.7M) ***
+[12/28 22:54:06     35s] Total net length = 6.021e+04 (3.093e+04 2.928e+04) (ext = 8.166e+03)
+[12/28 22:54:06     35s] % End Load placement data ... (date=12/28 22:54:06, total cpu=0:00:00.1, real=0:00:00.0, peak res=1382.2M, current mem=1382.2M)
+[12/28 22:54:06     35s] Reading PG file /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/axi_dma_top.pg.gz, version#2, (Created by Innovus v21.19-s058_1 on       Mon Dec 28 22:38:11 2026)
+[12/28 22:54:06     35s] *** Completed restorePGFile (cpu=0:00:00.0 real=0:00:00.0 mem=1577.7M) ***
+[12/28 22:54:07     36s] % Begin Load routing data ... (date=12/28 22:54:06, mem=1382.2M)
+[12/28 22:54:07     36s] Reading routing file - /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/axi_dma_top.route.gz.
+[12/28 22:54:07     36s] Reading Innovus routing data (Created by Innovus v21.19-s058_1 on Mon Dec 28 22:38:11 2026 Format: 20.1) ...
+[12/28 22:54:07     36s] *** Total 4456 nets are successfully restored.
+[12/28 22:54:07     36s] *** Completed restoreRoute (cpu=0:00:00.0 real=0:00:00.0 mem=1580.7M) ***
+[12/28 22:54:07     36s] % End Load routing data ... (date=12/28 22:54:07, total cpu=0:00:00.1, real=0:00:00.0, peak res=1390.1M, current mem=1390.1M)
+[12/28 22:54:07     36s] TAT_INFO: restoreCongMap REAL = 0 : CPU = 0 : MEM = 0.
+[12/28 22:54:07     36s] Reading property file /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/axi_dma_top.prop
+[12/28 22:54:07     36s] *** Completed restoreProperty (cpu=0:00:00.0 real=0:00:00.0 mem=1584.7M) ***
+[12/28 22:54:07     36s] Reading dirtyarea snapshot file /data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/axi_dma_top.db.da.gz (Create by Innovus v21.19-s058_1 on Mon Dec 28 22:38:11 2026, version: 6).
+[12/28 22:54:07     36s] Loading preRoute extraction data from directory '/data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/extraction/' ...
+[12/28 22:54:07     36s] Restore PreRoute RC Grid meta data successful.
+[12/28 22:54:07     36s] Extraction setup Started 
+[12/28 22:54:07     36s] 
+[12/28 22:54:07     36s] Trim Metal Layers:
+[12/28 22:54:07     36s] Initializing multi-corner RC extraction with 1 active RC Corners ...
+[12/28 22:54:07     36s] Process node set using 'setDesignMode' is less than or equal to 32nm, for which captable file(s) would be ignored as preRoute extraction would instead use technology file. For postRoute extraction, default value for effort level would be 'medium' and effort level 'low' would not be allowed.
+[12/28 22:54:07     36s] __QRC_SADV_USE_LE__ is set 0
+[12/28 22:54:08     36s] Metal Layer Id 1 is M1 
+[12/28 22:54:08     36s] Metal Layer Id 2 is M2 
+[12/28 22:54:08     36s] Metal Layer Id 3 is M3 
+[12/28 22:54:08     36s] Metal Layer Id 4 is M4 
+[12/28 22:54:08     36s] Metal Layer Id 5 is M5 
+[12/28 22:54:08     36s] Metal Layer Id 6 is M6 
+[12/28 22:54:08     36s] Metal Layer Id 7 is M7 
+[12/28 22:54:08     36s] Metal Layer Id 8 is AP 
+[12/28 22:54:08     36s] Via Layer Id 33 is CO 
+[12/28 22:54:08     36s] Via Layer Id 34 is VIA1 
+[12/28 22:54:08     36s] Via Layer Id 35 is VIA2 
+[12/28 22:54:08     36s] Via Layer Id 36 is VIA3 
+[12/28 22:54:08     36s] Via Layer Id 37 is VIA4 
+[12/28 22:54:08     36s] Via Layer Id 38 is VIA5 
+[12/28 22:54:08     36s] Via Layer Id 39 is VIA6 
+[12/28 22:54:08     36s] Via Layer Id 40 is RV 
+[12/28 22:54:08     36s] 
+[12/28 22:54:08     36s] Trim Metal Layers:
+[12/28 22:54:08     36s] Generating auto layer map file.
+[12/28 22:54:08     36s]  lef metal Layer Id 1 mapped to tech Id 5 of Layer m1 
+[12/28 22:54:08     36s]  lef via Layer Id 1 mapped to tech Id 6 of Layer via1 
+[12/28 22:54:08     36s]  lef metal Layer Id 2 mapped to tech Id 7 of Layer m2 
+[12/28 22:54:08     36s]  lef via Layer Id 2 mapped to tech Id 8 of Layer via2 
+[12/28 22:54:08     36s]  lef metal Layer Id 3 mapped to tech Id 9 of Layer m3 
+[12/28 22:54:08     36s]  lef via Layer Id 3 mapped to tech Id 10 of Layer via3 
+[12/28 22:54:08     36s]  lef metal Layer Id 4 mapped to tech Id 11 of Layer m4 
+[12/28 22:54:08     36s]  lef via Layer Id 4 mapped to tech Id 12 of Layer via4 
+[12/28 22:54:08     36s]  lef metal Layer Id 5 mapped to tech Id 13 of Layer m5 
+[12/28 22:54:08     36s]  lef via Layer Id 5 mapped to tech Id 14 of Layer via5 
+[12/28 22:54:08     36s]  lef metal Layer Id 6 mapped to tech Id 15 of Layer m6 
+[12/28 22:54:08     36s]  lef via Layer Id 6 mapped to tech Id 16 of Layer via6 
+[12/28 22:54:08     36s]  lef metal Layer Id 7 mapped to tech Id 17 of Layer m7 
+[12/28 22:54:08     36s]  lef via Layer Id 7 mapped to tech Id 18 of Layer rv 
+[12/28 22:54:08     36s]  lef metal Layer Id 8 mapped to tech Id 19 of Layer ap 
+[12/28 22:54:08     36s] Metal Layer Id 1 mapped to 5 
+[12/28 22:54:08     36s] Via Layer Id 1 mapped to 6 
+[12/28 22:54:08     36s] Metal Layer Id 2 mapped to 7 
+[12/28 22:54:08     36s] Via Layer Id 2 mapped to 8 
+[12/28 22:54:08     36s] Metal Layer Id 3 mapped to 9 
+[12/28 22:54:08     36s] Via Layer Id 3 mapped to 10 
+[12/28 22:54:08     36s] Metal Layer Id 4 mapped to 11 
+[12/28 22:54:08     36s] Via Layer Id 4 mapped to 12 
+[12/28 22:54:08     36s] Metal Layer Id 5 mapped to 13 
+[12/28 22:54:08     36s] Via Layer Id 5 mapped to 14 
+[12/28 22:54:08     36s] Metal Layer Id 6 mapped to 15 
+[12/28 22:54:08     36s] Via Layer Id 6 mapped to 16 
+[12/28 22:54:08     36s] Metal Layer Id 7 mapped to 17 
+[12/28 22:54:08     36s] Via Layer Id 7 mapped to 18 
+[12/28 22:54:08     36s] Metal Layer Id 8 mapped to 19 
+[12/28 22:54:08     36s] eee: pegPreRouteEnableSaveRestoreRCPatterns:1, retVal:1, doesAnyTechFileNeedExtraction1
+[12/28 22:54:08     36s] eee: Reading patterns meta data.
+[12/28 22:54:08     36s] Restore PreRoute Pattern Extraction data successful in header.
+[12/28 22:54:08     36s] Loading preRoute extracted patterns from file '/data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/axi_dma_top.techData.gz' ...
+[12/28 22:54:08     36s] readViaRC viaRead:315, nrVia:315
+[12/28 22:54:08     36s] isWireRCValid Validate checksum:6342424, FromFile:6342424accessWirePatterns Pattern count:41148, FromFile:41148 Checksum:6342424, FromFile:6342424
+[12/28 22:54:08     36s] eee: PatternAvail:1, PreRoutePatternReadFailed:0
+[12/28 22:54:08     36s] Restore PreRoute Pattern Extraction data successful.
+[12/28 22:54:08     36s] Completed (cpu: 0:00:00.4 real: 0:00:01.0)
+[12/28 22:54:08     36s] Set Shrink Factor to 0.90000 (from technology file)
+[12/28 22:54:08     36s] Summary of Active RC-Corners : 
+[12/28 22:54:08     36s]  
+[12/28 22:54:08     36s]  Analysis View: VIEW_TT
+[12/28 22:54:08     36s]     RC-Corner Name        : RC_TYP
+[12/28 22:54:08     36s]     RC-Corner Index       : 0
+[12/28 22:54:08     36s]     RC-Corner Temperature : 25 Celsius
+[12/28 22:54:08     36s]     RC-Corner Cap Table   : ''
+[12/28 22:54:08     36s]     RC-Corner PreRoute Res Factor         : 1
+[12/28 22:54:08     36s]     RC-Corner PreRoute Cap Factor         : 1
+[12/28 22:54:08     36s]     RC-Corner PostRoute Res Factor        : 1 {1 1 1}
+[12/28 22:54:08     36s]     RC-Corner PostRoute Cap Factor        : 1 {1 1 1}
+[12/28 22:54:08     36s]     RC-Corner PostRoute XCap Factor       : 1 {1 1 1}
+[12/28 22:54:08     36s]     RC-Corner PreRoute Clock Res Factor   : 1	[Derived from postRoute_res (effortLevel low)]
+[12/28 22:54:08     36s]     RC-Corner PreRoute Clock Cap Factor   : 1	[Derived from postRoute_cap (effortLevel low)]
+[12/28 22:54:08     36s]     RC-Corner PostRoute Clock Cap Factor  : 1 {1 1 1} 	[Derived from postRoute_cap (effortLevel medium)]
+[12/28 22:54:08     36s]     RC-Corner PostRoute Clock Res Factor  : 1 {1 1 1} 	[Derived from postRoute_res (effortLevel medium)]
+[12/28 22:54:08     36s]     RC-Corner PostRoute Clock coupling capacitance Factor : 1 {1 1 1} 	[Derived from postRoute_xcap (effortLevel medium)]
+[12/28 22:54:08     36s]     RC-Corner Technology file: '/data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/libs/mmmc/RC_TYP/qrcTechFile'
+[12/28 22:54:08     36s] 
+[12/28 22:54:08     36s] Trim Metal Layers:
+[12/28 22:54:08     36s] LayerId::1 widthSet size::1
+[12/28 22:54:08     36s] LayerId::2 widthSet size::1
+[12/28 22:54:08     36s] LayerId::3 widthSet size::1
+[12/28 22:54:08     36s] LayerId::4 widthSet size::1
+[12/28 22:54:08     36s] LayerId::5 widthSet size::1
+[12/28 22:54:08     36s] LayerId::6 widthSet size::1
+[12/28 22:54:08     36s] LayerId::7 widthSet size::1
+[12/28 22:54:08     36s] LayerId::8 widthSet size::1
+[12/28 22:54:08     36s] Checksum of RCGrid density data read::(96 96) passed::1
+[12/28 22:54:08     36s] Restore PreRoute RC Grid data successful.
+[12/28 22:54:08     36s] eee: pegSigSF::1.070000
+[12/28 22:54:08     36s] Initializing multi-corner resistance tables ...
+[12/28 22:54:08     36s] ReadRoutingBlockageFactor status::1
+[12/28 22:54:08     36s] Restore PreRoute Blockage data successful.
+[12/28 22:54:08     36s] eee: Reading Grid unit RC.
+[12/28 22:54:08     36s] pesRestorePreRouteExtractionData::readRCGridUnitRC called for corner::RC_TYP
+[12/28 22:54:08     36s] RCCorner in design data Name::RC_TYP Tech::/data/BC/buser24/axi4_dma_controller/physical/db/dma_filled.enc.dat/libs/mmmc/RC_TYP/qrcTechFile 25.000000 1.000000 1.000000 
+[12/28 22:54:08     36s] RCCorner in saved data Name::RC_TYP Tech::/data/BC/buser24/axi4_dma_controller/physical/db/dma_postroute_opt.enc.dat/libs/mmmc/RC_TYP/qrcTechFile 25.000000 1.000000 1.000000 
+[12/28 22:54:08     36s] Unit RC read checksum: 4608, count: 4608, status: 1
+[12/28 22:54:08     36s] Number of RC corner to be extracted::0
+[12/28 22:54:08     36s] eee: l::1 avDens::0.106719 usedTrk::1008.492669 availTrk::9450.000000 sigTrk::1008.492669
+[12/28 22:54:08     36s] eee: l::2 avDens::0.130507 usedTrk::948.353500 availTrk::7266.666667 sigTrk::948.353500
+[12/28 22:54:08     36s] eee: l::3 avDens::0.255321 usedTrk::2504.700604 availTrk::9810.000000 sigTrk::2504.700604
+[12/28 22:54:08     36s] eee: l::4 avDens::0.338940 usedTrk::3294.494721 availTrk::9720.000000 sigTrk::3294.494721
+[12/28 22:54:08     36s] eee: l::5 avDens::0.158839 usedTrk::1529.615445 availTrk::9630.000000 sigTrk::1529.615445
+[12/28 22:54:08     36s] eee: l::6 avDens::0.302572 usedTrk::354.008666 availTrk::1170.000000 sigTrk::354.008666
+[12/28 22:54:08     36s] eee: l::7 avDens::0.194398 usedTrk::126.844444 availTrk::652.500000 sigTrk::126.844444
+[12/28 22:54:08     36s] eee: l::8 avDens::0.000000 usedTrk::0.000000 availTrk::0.000000 sigTrk::0.000000
+[12/28 22:54:08     36s] eee: LAM: n=32 LLS=2-3 HLS=3-5 rDens=0.382039 uaWl=1.000000 uaWlH=0.583370 aWlH=0.000000 lMod=0 pMax=0.917300 pMod=78 wcR=0.563800 newSi=0.001600 wHLS=1.409500 siPrev=0 viaL=0.000000 crit=0.000000 shortMod=0.000000 fMod=0.000000 
+[12/28 22:54:08     36s] Default value for postRoute extraction mode's effortLevel (-effortLevel option of setExtractRCMode) changed to 'medium'.
+[12/28 22:54:08     36s] Restore PreRoute all RC Grid data successful.Start generating vias ..
+[12/28 22:54:08     37s] #create default rule from bind_ndr_rule rule=0x7f89ed312b60 0x7f89b59c8018
+[12/28 22:54:08     37s] ### import design signature (1): route=1 fixed_route=1 flt_obj=0 vio=1905142130 swire=1 shield_wire=1 net_attr=1 dirty_area=0 del_dirty_area=0 cell=0 placement=0 pin_access=1 inst_pattern=1 via=648796792 routing_via=1
+[12/28 22:54:08     37s] Extracting standard cell pins and blockage ...... 
+[12/28 22:54:08     37s] Pin and blockage extraction finished
+[12/28 22:54:08     37s] Via generation completed successfully.
+[12/28 22:54:08     37s] __QRC_SADV_USE_LE__ is set 0
+[12/28 22:54:08     37s] Metal Layer Id 1 is M1 
+[12/28 22:54:08     37s] Metal Layer Id 2 is M2 
+[12/28 22:54:08     37s] Metal Layer Id 3 is M3 
+[12/28 22:54:08     37s] Metal Layer Id 4 is M4 
+[12/28 22:54:08     37s] Metal Layer Id 5 is M5 
+[12/28 22:54:08     37s] Metal Layer Id 6 is M6 
+[12/28 22:54:08     37s] Metal Layer Id 7 is M7 
+[12/28 22:54:08     37s] Metal Layer Id 8 is AP 
+[12/28 22:54:08     37s] Via Layer Id 33 is CO 
+[12/28 22:54:08     37s] Via Layer Id 34 is VIA1 
+[12/28 22:54:08     37s] Via Layer Id 35 is VIA2 
+[12/28 22:54:08     37s] Via Layer Id 36 is VIA3 
+[12/28 22:54:08     37s] Via Layer Id 37 is VIA4 
+[12/28 22:54:08     37s] Via Layer Id 38 is VIA5 
+[12/28 22:54:08     37s] Via Layer Id 39 is VIA6 
+[12/28 22:54:08     37s] Via Layer Id 40 is RV 
+[12/28 22:54:08     37s] 
+[12/28 22:54:08     37s] Trim Metal Layers:
+[12/28 22:54:08     37s] Generating auto layer map file.
+[12/28 22:54:08     37s]  lef metal Layer Id 1 mapped to tech Id 5 of Layer m1 
+[12/28 22:54:08     37s]  lef via Layer Id 1 mapped to tech Id 6 of Layer via1 
+[12/28 22:54:08     37s]  lef metal Layer Id 2 mapped to tech Id 7 of Layer m2 
+[12/28 22:54:08     37s]  lef via Layer Id 2 mapped to tech Id 8 of Layer via2 
+[12/28 22:54:08     37s]  lef metal Layer Id 3 mapped to tech Id 9 of Layer m3 
+[12/28 22:54:08     37s]  lef via Layer Id 3 mapped to tech Id 10 of Layer via3 
+[12/28 22:54:08     37s]  lef metal Layer Id 4 mapped to tech Id 11 of Layer m4 
+[12/28 22:54:08     37s]  lef via Layer Id 4 mapped to tech Id 12 of Layer via4 
+[12/28 22:54:08     37s]  lef metal Layer Id 5 mapped to tech Id 13 of Layer m5 
+[12/28 22:54:08     37s]  lef via Layer Id 5 mapped to tech Id 14 of Layer via5 
+[12/28 22:54:08     37s]  lef metal Layer Id 6 mapped to tech Id 15 of Layer m6 
+[12/28 22:54:08     37s]  lef via Layer Id 6 mapped to tech Id 16 of Layer via6 
+[12/28 22:54:08     37s]  lef metal Layer Id 7 mapped to tech Id 17 of Layer m7 
+[12/28 22:54:08     37s]  lef via Layer Id 7 mapped to tech Id 18 of Layer rv 
+[12/28 22:54:08     37s]  lef metal Layer Id 8 mapped to tech Id 19 of Layer ap 
+[12/28 22:54:08     37s] Metal Layer Id 1 mapped to 5 
+[12/28 22:54:08     37s] Via Layer Id 1 mapped to 6 
+[12/28 22:54:08     37s] Metal Layer Id 2 mapped to 7 
+[12/28 22:54:08     37s] Via Layer Id 2 mapped to 8 
+[12/28 22:54:08     37s] Metal Layer Id 3 mapped to 9 
+[12/28 22:54:08     37s] Via Layer Id 3 mapped to 10 
+[12/28 22:54:08     37s] Metal Layer Id 4 mapped to 11 
+[12/28 22:54:08     37s] Via Layer Id 4 mapped to 12 
+[12/28 22:54:08     37s] Metal Layer Id 5 mapped to 13 
+[12/28 22:54:08     37s] Via Layer Id 5 mapped to 14 
+[12/28 22:54:08     37s] Metal Layer Id 6 mapped to 15 
+[12/28 22:54:08     37s] Via Layer Id 6 mapped to 16 
+[12/28 22:54:08     37s] Metal Layer Id 7 mapped to 17 
+[12/28 22:54:08     37s] Via Layer Id 7 mapped to 18 
+[12/28 22:54:08     37s] Metal Layer Id 8 mapped to 19 
+[12/28 22:54:08     37s] eee: pegPreRouteEnableSaveRestoreRCPatterns:1, retVal:1, doesAnyTechFileNeedExtraction1
+[12/28 22:54:08     37s] eee: Reading patterns meta data.
+[12/28 22:54:08     37s] eee: PatternAvail:0, PreRoutePatternReadFailed:1
+[12/28 22:54:08     37s] Restore PreRoute Pattern Extraction data failed.
+[12/28 22:54:08     37s] Initializing preRoute extraction patterns for new vias... Metal Layer Id 1 is M1 
+[12/28 22:54:09     37s] Metal Layer Id 2 is M2 
+[12/28 22:54:09     37s] Metal Layer Id 3 is M3 
+[12/28 22:54:09     37s] Metal Layer Id 4 is M4 
+[12/28 22:54:09     37s] Metal Layer Id 5 is M5 
+[12/28 22:54:09     37s] Metal Layer Id 6 is M6 
+[12/28 22:54:09     37s] Metal Layer Id 7 is M7 
+[12/28 22:54:09     37s] Metal Layer Id 8 is AP 
+[12/28 22:54:09     37s] Via Layer Id 33 is CO 
+[12/28 22:54:09     37s] Via Layer Id 34 is VIA1 
+[12/28 22:54:09     37s] Via Layer Id 35 is VIA2 
+[12/28 22:54:09     37s] Via Layer Id 36 is VIA3 
+[12/28 22:54:09     37s] Via Layer Id 37 is VIA4 
+[12/28 22:54:09     37s] Via Layer Id 38 is VIA5 
+[12/28 22:54:09     37s] Via Layer Id 39 is VIA6 
+[12/28 22:54:09     37s] Via Layer Id 40 is RV 
+[12/28 22:54:09     37s] 
+[12/28 22:54:09     37s] Trim Metal Layers:
+[12/28 22:54:09     37s] Generating auto layer map file.
+[12/28 22:54:09     37s]  lef metal Layer Id 1 mapped to tech Id 5 of Layer m1 
+[12/28 22:54:09     37s]  lef via Layer Id 1 mapped to tech Id 6 of Layer via1 
+[12/28 22:54:09     37s]  lef metal Layer Id 2 mapped to tech Id 7 of Layer m2 
+[12/28 22:54:09     37s]  lef via Layer Id 2 mapped to tech Id 8 of Layer via2 
+[12/28 22:54:09     37s]  lef metal Layer Id 3 mapped to tech Id 9 of Layer m3 
+[12/28 22:54:09     37s]  lef via Layer Id 3 mapped to tech Id 10 of Layer via3 
+[12/28 22:54:09     37s]  lef metal Layer Id 4 mapped to tech Id 11 of Layer m4 
+[12/28 22:54:09     37s]  lef via Layer Id 4 mapped to tech Id 12 of Layer via4 
+[12/28 22:54:09     37s]  lef metal Layer Id 5 mapped to tech Id 13 of Layer m5 
+[12/28 22:54:09     37s]  lef via Layer Id 5 mapped to tech Id 14 of Layer via5 
+[12/28 22:54:09     37s]  lef metal Layer Id 6 mapped to tech Id 15 of Layer m6 
+[12/28 22:54:09     37s]  lef via Layer Id 6 mapped to tech Id 16 of Layer via6 
+[12/28 22:54:09     37s]  lef metal Layer Id 7 mapped to tech Id 17 of Layer m7 
+[12/28 22:54:09     37s]  lef via Layer Id 7 mapped to tech Id 18 of Layer rv 
+[12/28 22:54:09     37s]  lef metal Layer Id 8 mapped to tech Id 19 of Layer ap 
+[12/28 22:54:09     37s] Metal Layer Id 1 mapped to 5 
+[12/28 22:54:09     37s] Via Layer Id 1 mapped to 6 
+[12/28 22:54:09     37s] Metal Layer Id 2 mapped to 7 
+[12/28 22:54:09     37s] Via Layer Id 2 mapped to 8 
+[12/28 22:54:09     37s] Metal Layer Id 3 mapped to 9 
+[12/28 22:54:09     37s] Via Layer Id 3 mapped to 10 
+[12/28 22:54:09     37s] Metal Layer Id 4 mapped to 11 
+[12/28 22:54:09     37s] Via Layer Id 4 mapped to 12 
+[12/28 22:54:09     37s] Metal Layer Id 5 mapped to 13 
+[12/28 22:54:09     37s] Via Layer Id 5 mapped to 14 
+[12/28 22:54:09     37s] Metal Layer Id 6 mapped to 15 
+[12/28 22:54:09     37s] Via Layer Id 6 mapped to 16 
+[12/28 22:54:09     37s] Metal Layer Id 7 mapped to 17 
+[12/28 22:54:09     37s] Via Layer Id 7 mapped to 18 
+[12/28 22:54:09     37s] Metal Layer Id 8 mapped to 19 
+[12/28 22:54:09     37s] Completed (cpu: 0:00:00.9 real: 0:00:01.0)
+[12/28 22:54:09     38s] % Begin Load power constraints ... (date=12/28 22:54:09, mem=1451.7M)
+[12/28 22:54:09     38s] % End Load power constraints ... (date=12/28 22:54:09, total cpu=0:00:00.0, real=0:00:00.0, peak res=1457.8M, current mem=1457.8M)
+[12/28 22:54:09     38s] % Begin load AAE data ... (date=12/28 22:54:09, mem=1496.2M)
+[12/28 22:54:09     38s] AAE DB initialization (MEM=1717.69 CPU=0:00:00.0 REAL=0:00:00.0) 
+[12/28 22:54:09     38s] % End load AAE data ... (date=12/28 22:54:09, total cpu=0:00:00.4, real=0:00:00.0, peak res=1501.8M, current mem=1501.8M)
+[12/28 22:54:09     38s] Restoring CCOpt config...
+[12/28 22:54:09     38s] 
+[12/28 22:54:09     38s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[12/28 22:54:09     38s] Summary for sequential cells identification: 
+[12/28 22:54:09     38s]   Identified SBFF number: 303
+[12/28 22:54:09     38s]   Identified MBFF number: 0
+[12/28 22:54:09     38s]   Identified SB Latch number: 0
+[12/28 22:54:09     38s]   Identified MB Latch number: 0
+[12/28 22:54:09     38s]   Not identified SBFF number: 0
+[12/28 22:54:09     38s]   Not identified MBFF number: 0
+[12/28 22:54:09     38s]   Not identified SB Latch number: 0
+[12/28 22:54:09     38s]   Not identified MB Latch number: 0
+[12/28 22:54:09     38s]   Number of sequential cells which are not FFs: 75
+[12/28 22:54:09     38s]  Visiting view : VIEW_TT
+[12/28 22:54:09     38s]    : PowerDomain = none : Weighted F : unweighted  = 4.20 (1.000) with rcCorner = 0
+[12/28 22:54:09     38s]    : PowerDomain = none : Weighted F : unweighted  = 3.60 (1.000) with rcCorner = -1
+[12/28 22:54:09     38s]  Visiting view : VIEW_TT
+[12/28 22:54:09     38s]    : PowerDomain = none : Weighted F : unweighted  = 4.20 (1.000) with rcCorner = 0
+[12/28 22:54:09     38s]    : PowerDomain = none : Weighted F : unweighted  = 3.60 (1.000) with rcCorner = -1
+[12/28 22:54:09     38s] 
+[12/28 22:54:09     38s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[12/28 22:54:09     38s]   Extracting original clock gating for dma_clk...
+[12/28 22:54:09     38s]     clock_tree dma_clk contains 980 sinks and 0 clock gates.
+[12/28 22:54:09     38s]   Extracting original clock gating for dma_clk done.
+[12/28 22:54:09     38s]   The skew group dma_clk/MODE_FUNC was created. It contains 980 sinks and 1 sources.
+[12/28 22:54:10     38s]   The skew group dma_clk/MODE_FUNC was created. It contains 980 sinks and 1 sources.
+[12/28 22:54:10     38s] Restoring CCOpt config done.
+[12/28 22:54:10     38s] 
+[12/28 22:54:10     38s] TimeStamp Deleting Cell Server Begin ...
+[12/28 22:54:10     38s] 
+[12/28 22:54:10     38s] TimeStamp Deleting Cell Server End ...
+[12/28 22:54:10     38s] 
+[12/28 22:54:10     38s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[12/28 22:54:10     38s] Summary for sequential cells identification: 
+[12/28 22:54:10     38s]   Identified SBFF number: 303
+[12/28 22:54:10     38s]   Identified MBFF number: 0
+[12/28 22:54:10     38s]   Identified SB Latch number: 0
+[12/28 22:54:10     38s]   Identified MB Latch number: 0
+[12/28 22:54:10     38s]   Not identified SBFF number: 0
+[12/28 22:54:10     38s]   Not identified MBFF number: 0
+[12/28 22:54:10     38s]   Not identified SB Latch number: 0
+[12/28 22:54:10     38s]   Not identified MB Latch number: 0
+[12/28 22:54:10     38s]   Number of sequential cells which are not FFs: 75
+[12/28 22:54:10     38s] Total number of combinational cells: 627
+[12/28 22:54:10     38s] Total number of sequential cells: 378
+[12/28 22:54:10     38s] Total number of tristate cells: 7
+[12/28 22:54:10     38s] Total number of level shifter cells: 0
+[12/28 22:54:10     38s] Total number of power gating cells: 0
+[12/28 22:54:10     38s] Total number of isolation cells: 0
+[12/28 22:54:10     38s] Total number of power switch cells: 0
+[12/28 22:54:10     38s] Total number of pulse generator cells: 0
+[12/28 22:54:10     38s] Total number of always on buffers: 0
+[12/28 22:54:10     38s] Total number of retention cells: 0
+[12/28 22:54:10     38s] Total number of physical cells: 42
+[12/28 22:54:10     38s] List of usable buffers: BUFFD0P7BWP30P140 BUFFD0BWP30P140 BUFFD12BWP30P140 BUFFD16BWP30P140 BUFFD1BWP30P140 BUFFD1P5BWP30P140 BUFFD2BWP30P140 BUFFD3BWP30P140 BUFFD4BWP30P140 BUFFD6BWP30P140 BUFFD8BWP30P140 CKBD1BWP30P140 CKBD0BWP30P140 CKBD12BWP30P140 CKBD16BWP30P140 CKBD2BWP30P140 CKBD3BWP30P140 CKBD4BWP30P140 CKBD6BWP30P140 CKBD8BWP30P140 DCCKBD12BWP30P140 DCCKBD16BWP30P140 DCCKBD4BWP30P140 DCCKBD8BWP30P140 DEL025D1BWP30P140
+[12/28 22:54:10     38s] Total number of usable buffers: 25
+[12/28 22:54:10     38s] List of unusable buffers: BUFFD20BWP30P140 BUFFD24BWP30P140 CKBD20BWP30P140 CKBD24BWP30P140 DCCKBD20BWP30P140 GBUFFD1BWP30P140 GBUFFD3BWP30P140 GBUFFD2BWP30P140 GBUFFD4BWP30P140 GBUFFD8BWP30P140 GBUFFMCOD2BWP30P140 GBUFFMCOD1BWP30P140 GBUFFMCOD4BWP30P140 GBUFFMCOD3BWP30P140 GBUFFMCOD8BWP30P140
+[12/28 22:54:10     38s] Total number of unusable buffers: 15
+[12/28 22:54:10     38s] List of usable inverters: CKND1BWP30P140 CKND0BWP30P140 CKND12BWP30P140 CKND16BWP30P140 CKND2BWP30P140 CKND3BWP30P140 CKND4BWP30P140 CKND6BWP30P140 CKND8BWP30P140 DCCKND12BWP30P140 DCCKND16BWP30P140 DCCKND4BWP30P140 DCCKND8BWP30P140 INVD0P7BWP30P140 INVD0BWP30P140 INVD12BWP30P140 INVD15BWP30P140 INVD16BWP30P140 INVD18BWP30P140 INVD1BWP30P140 INVD2BWP30P140 INVD1P5BWP30P140 INVD3BWP30P140 INVD4BWP30P140 INVD6BWP30P140 INVD8BWP30P140 INVD9BWP30P140
+[12/28 22:54:10     38s] Total number of usable inverters: 27
+[12/28 22:54:10     38s] List of unusable inverters: CKND20BWP30P140 CKND24BWP30P140 DCCKND20BWP30P140 GINVD2BWP30P140 GINVD1BWP30P140 GINVD4BWP30P140 GINVD3BWP30P140 GINVD8BWP30P140 GINVMCOD1BWP30P140 GINVMCOD2BWP30P140 GINVMCOD4BWP30P140 GINVMCOD3BWP30P140 GINVMCOD8BWP30P140 INVD20BWP30P140 INVD21BWP30P140 INVD24BWP30P140 INVD32BWP30P140
+[12/28 22:54:10     38s] Total number of unusable inverters: 17
+[12/28 22:54:10     38s] List of identified usable delay cells: DEL050MD1BWP30P140 DEL075MD1BWP30P140 DEL100MD1BWP30P140 DEL150MD1BWP30P140 DEL200MD1BWP30P140 DEL250MD1BWP30P140
+[12/28 22:54:10     38s] Total number of identified usable delay cells: 6
+[12/28 22:54:10     38s] List of identified unusable delay cells:
+[12/28 22:54:10     38s] Total number of identified unusable delay cells: 0
+[12/28 22:54:10     38s] 
+[12/28 22:54:10     38s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[12/28 22:54:10     38s] 
+[12/28 22:54:10     38s] TimeStamp Deleting Cell Server Begin ...
+[12/28 22:54:10     38s] 
+[12/28 22:54:10     38s] TimeStamp Deleting Cell Server End ...
+[12/28 22:54:10     38s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version . They will be removed in the next release. 
+[12/28 22:54:10     38s] timing_enable_separate_device_slew_effect_sensitivities
+[12/28 22:54:10     38s] #% End load design ... (date=12/28 22:54:10, total cpu=0:00:24.5, real=0:00:25.0, peak res=1526.1M, current mem=1508.8M)
+[12/28 22:54:10     38s] 
+[12/28 22:54:10     38s] *** Summary of all messages that are not suppressed in this session:
+[12/28 22:54:10     38s] Severity  ID               Count  Summary                                  
+[12/28 22:54:10     38s] WARNING   IMPLF-200            1  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[12/28 22:54:10     38s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[12/28 22:54:10     38s] WARNING   IMPOPT-3602          2  The specified path group name %s is not ...
+[12/28 22:54:10     38s] WARNING   NRIF-90              1  Option setNanoRouteMode -routeBottomRout...
+[12/28 22:54:10     38s] WARNING   NRIF-91              1  Option setNanoRouteMode -routeTopRouting...
+[12/28 22:54:10     38s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[12/28 22:54:10     38s] WARNING   IMPTCM-77            1  Option "%s" for command %s is obsolete a...
+[12/28 22:54:10     38s] WARNING   TECHLIB-302         19  No function defined for cell '%s'. The c...
+[12/28 22:54:10     38s] *** Message Summary: 30 warning(s), 0 error(s)
+[12/28 22:54:10     38s] 
+[12/28 22:54:10     38s] <CMD> fit

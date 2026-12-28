@@ -1,0 +1,100 @@
+[12/28 21:23:03      0s] 
+[12/28 21:23:03      0s] Cadence Innovus(TM) Implementation System.
+[12/28 21:23:03      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[12/28 21:23:03      0s] 
+[12/28 21:23:03      0s] Version:	v21.19-s058_1, built Thu Apr 4 09:59:17 PDT 2024
+[12/28 21:23:03      0s] Options:	-nowin -init ../../physical/scripts/init_floorplan.tcl 
+[12/28 21:23:03      0s] Date:		Mon Dec 28 21:23:03 2026
+[12/28 21:23:03      0s] Host:		lfserver1.iith.ac.in (x86_64 w/Linux 5.14.0-503.11.1.el9_5.x86_64) (2cores*112cpus*AMD EPYC 7513 32-Core Processor 512KB)
+[12/28 21:23:03      0s] OS:		Red Hat Enterprise Linux 9.5 (Plow)
+[12/28 21:23:03      0s] 
+[12/28 21:23:03      0s] License:
+[12/28 21:23:03      0s] 		[21:23:03.427866] Configured Lic search path (21.01-s002): 5280@14.139.1.126:1717@14.139.1.126
+
+[12/28 21:23:04      0s] 		invs	Innovus Implementation System	21.1	checkout succeeded
+[12/28 21:23:04      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[12/28 21:23:21     10s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Innovus v21.19-s058_1 (64bit) 04/04/2024 09:59 (Linux 3.10.0-693.el7.x86_64)
+[12/28 21:23:24     12s] @(#)CDS: NanoRoute 21.19-s058_1 NR231113-0413/21_19-UB (database version 18.20.605) {superthreading v2.17}
+[12/28 21:23:24     12s] @(#)CDS: AAE 21.19-s004 (64bit) 04/04/2024 (Linux 3.10.0-693.el7.x86_64)
+[12/28 21:23:24     12s] @(#)CDS: CTE 21.19-s010_1 () Mar 27 2024 01:55:37 ( )
+[12/28 21:23:24     12s] @(#)CDS: SYNTECH 21.19-s002_1 () Sep  6 2023 22:17:00 ( )
+[12/28 21:23:24     12s] @(#)CDS: CPE v21.19-s026
+[12/28 21:23:24     12s] @(#)CDS: IQuantus/TQuantus 21.1.1-s966 (64bit) Wed Mar 8 10:22:20 PST 2023 (Linux 3.10.0-693.el7.x86_64)
+[12/28 21:23:24     12s] @(#)CDS: OA 22.60-p087 Thu Feb  9 09:35:26 2023
+[12/28 21:23:24     12s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[12/28 21:23:24     12s] @(#)CDS: RCDB 11.15.0
+[12/28 21:23:24     12s] @(#)CDS: STYLUS 21.12-s019_1 (12/20/2022 05:13 PST)
+[12/28 21:23:24     12s] @(#)CDS: SystemPlanner-21.18-10439 (21.18) (2023-03-01 15:40:03+0800)
+[12/28 21:23:24     12s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_3651125_lfserver1.iith.ac.in_buser24_FCh4ij.
+
+[12/28 21:23:24     12s] Change the soft stacksize limit to 0.2%RAM (515 mbytes). Set global soft_stack_size_limit to change the value.
+[12/28 21:23:25     13s] 
+[12/28 21:23:25     13s] **INFO:  MMMC transition support version v31-84 
+[12/28 21:23:25     13s] 
+[12/28 21:23:25     13s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[12/28 21:23:25     13s] <CMD> suppressMessage ENCEXT-2799
+[12/28 21:23:25     13s] <CMD> getVersion
+[12/28 21:23:26     13s] [INFO] Loading PVS 20.11 fill procedures
+[12/28 21:23:26     13s] **WARN: Tk package not loaded. The PVS fill DRC monitor is disabled.
+[12/28 21:23:26     13s] Sourcing file "../../physical/scripts/init_floorplan.tcl" ...
+[12/28 21:23:26     13s] <CMD> set init_top_cell axi_dma_top
+[12/28 21:23:26     13s] <CMD> set init_verilog /data/BC/buser24/axi4_dma_controller/reports/synthesis/sweep_20261228_205647_3619443/1000MHz/netlist/axi_dma_top_mapped.v
+[12/28 21:23:26     13s] <CMD> set init_lef_file {{/App/MuseTSMC28/28HPCRF/APR Tech/Cadence/tn28clpr002e1_1_9_1a/PRTF_EDI_28nm_Cad_V19_1a/PR_tech/Cadence/LefHeader/HVH/tsmcn28_7lm4X2ZUTRDL.tlef} /App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140_110a/lef/tcbn28hpcplusbwp30p140.lef}
+[12/28 21:23:26     13s] <CMD> set init_mmmc_file /data/BC/buser24/axi4_dma_controller/physical/mmmc/dma_mmmc.tcl
+[12/28 21:23:26     13s] <CMD> set init_pwr_net VDD
+[12/28 21:23:26     13s] <CMD> set init_gnd_net VSS
+[12/28 21:23:26     13s] <CMD> init_design
+[12/28 21:23:26     14s] #% Begin Load MMMC data ... (date=12/28 21:23:26, mem=893.5M)
+[12/28 21:23:26     14s] #% End Load MMMC data ... (date=12/28 21:23:26, total cpu=0:00:00.0, real=0:00:00.0, peak res=893.5M, current mem=893.5M)
+[12/28 21:23:26     14s] 
+[12/28 21:23:26     14s] Loading LEF file /App/MuseTSMC28/28HPCRF/APR Tech/Cadence/tn28clpr002e1_1_9_1a/PRTF_EDI_28nm_Cad_V19_1a/PR_tech/Cadence/LefHeader/HVH/tsmcn28_7lm4X2ZUTRDL.tlef ...
+[12/28 21:23:26     14s] **ERROR: (IMPSYUTIL-109):	'/App/MuseTSMC28/28HPCRF/APR Tech/Cadence/tn28clpr002e1_1_9_1a/PRTF_EDI_28nm_Cad_V19_1a/PR_tech/Cadence/LefHeader/HVH/tsmcn28_7lm4X2ZUTRDL.tlef' is an invalid file name.
+**ERROR: (IMPSYUTIL-96):	Cannot open (for read) lef file: '/App/MuseTSMC28/28HPCRF/APR Tech/Cadence/tn28clpr002e1_1_9_1a/PRTF_EDI_28nm_Cad_V19_1a/PR_tech/Cadence/LefHeader/HVH/tsmcn28_7lm4X2ZUTRDL.tlef'. The reason is: No such file or directory
+Type 'man IMPSYUTIL-96' for more detail.
+[12/28 21:23:26     14s] **ERROR: (IMPLF-2):	Could not open LEF file '/App/MuseTSMC28/28HPCRF/APR Tech/Cadence/tn28clpr002e1_1_9_1a/PRTF_EDI_28nm_Cad_V19_1a/PR_tech/Cadence/LefHeader/HVH/tsmcn28_7lm4X2ZUTRDL.tlef'
+**ERROR: (IMPLF-26):	No technology information is defined in the first LEF file.
+Please rearrange the LEF file order and make sure the technology LEF file is the
+first one, exit and restart Innovus.
+**ERROR: (IMPSYT-16013):	Loading LEF file(s) failed, and has aborted. Refer to error messages above for details. Please exit the tools and fix the errors first, then re-load design again.
+[12/28 21:23:26     14s] **ERROR: (IMPSYT-6692):	Invalid return code while executing '../../physical/scripts/init_floorplan.tcl' was returned and script processing was stopped. Review the following error in '../../physical/scripts/init_floorplan.tcl' then restart.
+[12/28 21:23:26     14s] Error info: ../../physical/scripts/init_floorplan.tcl: 
+[12/28 21:23:26     14s]     while executing
+[12/28 21:23:26     14s] "error $msg"
+[12/28 21:23:26     14s]     (procedure "apply_design" line 34)
+[12/28 21:23:26     14s]     invoked from within
+[12/28 21:23:26     14s] "apply_design $loadViewDefinition"
+[12/28 21:23:26     14s]     (procedure "init_design" line 407)
+[12/28 21:23:26     14s]     invoked from within
+[12/28 21:23:26     14s] "init_design"
+[12/28 21:23:26     14s]     (file "../../physical/scripts/init_floorplan.tcl" line 83)
+[12/28 21:23:26     14s]     invoked from within
+[12/28 21:23:26     14s] "::se_source_orig ../../physical/scripts/init_floorplan.tcl"
+[12/28 21:23:26     14s]     ("uplevel" body line 1)
+[12/28 21:23:26     14s]     invoked from within
+[12/28 21:23:26     14s] "uplevel [concat ::se_source_orig $args]"
+[12/28 21:23:26     14s]     (procedure "source" line 194)
+[12/28 21:23:26     14s]     invoked from within
+[12/28 21:23:26     14s] "source ../../physical/scripts/init_floorplan.tcl"
+[12/28 21:23:26     14s]     ("uplevel" body line 1)
+[12/28 21:23:26     14s]     invoked from within
+[12/28 21:23:26     14s] "uplevel #0 source ../../physical/scripts/init_floorplan.tcl"
+[12/28 21:23:26     14s]     ("eval" body line 1)
+[12/28 21:23:26     14s]     invoked from within
+[12/28 21:23:26     14s] "eval {uplevel #0 source ../../physical/scripts/init_floorplan.tcl}"
+[12/28 21:23:26     14s]     (in namespace inscope "::" script line 1)
+[12/28 21:23:26     14s]     invoked from within
+[12/28 21:23:26     14s] "namespace inscope :: eval "uplevel #0 source $fileName"".
+[12/28 21:24:59     14s] 
+[12/28 21:24:59     14s] *** Memory Usage v#1 (Current mem = 947.562M, initial mem = 493.945M) ***
+[12/28 21:25:00     14s] 
+[12/28 21:25:00     14s] *** Summary of all messages that are not suppressed in this session:
+[12/28 21:25:00     14s] Severity  ID               Count  Summary                                  
+[12/28 21:25:00     14s] ERROR     IMPLF-2              1  Could not open LEF file '%s'             
+[12/28 21:25:00     14s] ERROR     IMPLF-26             1  No technology information is defined in ...
+[12/28 21:25:00     14s] ERROR     IMPSYT-6692          1  Invalid return code while executing '%s'...
+[12/28 21:25:00     14s] ERROR     IMPSYT-16013         1  Loading LEF file(s) failed, and has abor...
+[12/28 21:25:00     14s] ERROR     IMPSYUTIL-96         1  Cannot open (for %s) %s file: '%s'. The ...
+[12/28 21:25:00     14s] ERROR     IMPSYUTIL-109        1  '%s' is an invalid file name.            
+[12/28 21:25:00     14s] *** Message Summary: 0 warning(s), 6 error(s)
+[12/28 21:25:00     14s] 
+[12/28 21:25:00     14s] --- Ending "Innovus" (totcpu=0:00:14.2, real=0:01:57, mem=947.6M) ---

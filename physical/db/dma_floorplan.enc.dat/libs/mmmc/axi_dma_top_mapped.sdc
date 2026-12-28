@@ -1,0 +1,1 @@
+/data/BC/buser24/axi4_dma_controller/reports/synthesis/sweep_20261228_205647_3619443/1000MHz/netlist/axi_dma_top_mapped.sdc

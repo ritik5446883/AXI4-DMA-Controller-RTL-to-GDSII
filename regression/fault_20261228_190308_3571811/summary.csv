@@ -1,0 +1,6 @@
+seed,status,exit_code,system_tests,random_tests,fault_tests,scenario_coverage,positive_coverage,fault_coverage,coverage_target,destination_words,read_bursts,write_bursts,read_beats,write_beats,discarded_words,cycles,coverage_db
+12345,FAIL,0,109,2502,32,64/64,100.00%,100.00%,MET,1818,363,346,1651,1527,124,14321,YES
+23456,FAIL,0,109,2502,32,64/64,100.00%,100.00%,MET,1872,378,361,1675,1572,103,14621,YES
+34567,FAIL,0,109,2502,32,64/64,100.00%,100.00%,MET,1947,363,346,1706,1604,102,14534,YES
+45678,FAIL,0,109,2502,32,64/64,100.00%,100.00%,MET,1809,360,343,1624,1533,91,14208,YES
+56789,FAIL,0,109,2502,32,64/64,100.00%,100.00%,MET,1802,353,336,1612,1486,126,14046,YES

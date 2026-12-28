@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-VFILE
+/App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/verilog/tcbn28hpcplusbwp30p140_110a/tcbn28hpcplusbwp30p140.v
+-sv
+-NOSPECIFY
+-I_INCDIR
+/App/Cadence/XCELIUM2503/tools/methodology/UVM/CDNS-1.1d/sv/src
+-DEFINE
+USE_PARAMETERIZED_WRAPPER
+-I_INCDIR
+/App/Cadence/XCELIUM2503/tools/methodology/UVM/CDNS-1.1d/additions/sv

@@ -1,0 +1,4 @@
+SDF_FILE = "/data/BC/buser24/axi4_dma_controller/physical/outputs/axi_dma_top.sdf",
+SCOPE = tb_dma_uvm_system.dut,
+LOG_FILE = "/data/BC/buser24/axi4_dma_controller/sim/dma_postroute_annotation.log",
+MTM_CONTROL = "TYPICAL";

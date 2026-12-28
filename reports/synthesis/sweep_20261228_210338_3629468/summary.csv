@@ -1,0 +1,4 @@
+frequency_mhz,period_ns,io_delay_ns,reported_period_ps,setup_slack_ps,tns_ps,violating_paths,cell_count,cell_area,power_w,status
+1100,0.909091,0.181818,909.0,5.8,0.0,0,2872,3611.664,5.20054e-03,TIMING_MET
+1250,0.800000,0.160000,800.0,2.0,0.0,0,2947,3638.754,5.92992e-03,TIMING_MET
+1500,0.666667,0.133333,667.0,0.6,0.0,0,3027,3664.206,7.15538e-03,TIMING_MET

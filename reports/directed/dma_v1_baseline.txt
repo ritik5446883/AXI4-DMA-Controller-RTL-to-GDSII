@@ -1,0 +1,16 @@
+PASS: 256-byte DMA transfer bytes=256 bursts=4
+PASS: Short final burst bytes=20 bursts=2
+PASS: Source/destination 4KB splits bytes=40 bursts=3
+PASS: Zero-length configuration
+PASS: Overlapping memory regions
+PASS: Address range overflow
+PASS: Misaligned source
+PASS: Invalid register access
+PASS: Read error and FIFO cleanup
+PASS: Write error and partial progress
+PASS: DMA recovery after errors bytes=64 bursts=1
+SYSTEM TESTS PASSED: 11
+DESTINATION WORDS CHECKED: 103
+TOTAL AXI READ BURSTS: 14
+TOTAL AXI WRITE BURSTS: 13
+ COMPLETE DMA VERIFICATION PASSED

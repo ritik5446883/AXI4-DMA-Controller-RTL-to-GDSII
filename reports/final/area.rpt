@@ -1,0 +1,11 @@
+    Hinst Name                Module Name                    Inst Count           Total Area
+-----------------------------------------------------------------------------------------
+axi_dma_top                                                        4164             5047.056
+ u_axil                       axi_lite_slave                        255              467.586
+ u_control                    dma_control                          1416             1161.972
+  u_control/u_burst_generator dma_burst_generator                    87               45.738
+ u_fifo                       sync_fifo_DATA_WIDTH32_DEPTH16       1544             2300.634
+ u_interrupt                  dma_interrupt                           2                1.134
+ u_read                       axi_read_engine                       192              230.706
+ u_registers                  dma_registers                         432              515.214
+ u_write                      axi_write_engine                      160              210.924

@@ -1,0 +1,21 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/run.lnx86.25.09.d
+-RUNMODE
+-sv
+rtl/dma_burst_generator.sv
+tb/directed/tb_dma_burst_generator.sv
+-CDSLIB
+./xcelium.d/run.lnx86.25.09.d/cdsrun.lib
+-HDLVAR
+./xcelium.d/run.lnx86.25.09.d/hdlrun.var
+-no_analogsolver
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/run.lnx86.25.09.d/xllibs
+-ALLOWUNBOUND
+-hastop

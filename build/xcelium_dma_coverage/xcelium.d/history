@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(28Dec2026:18:48:27):( xrun -sv -access +rwc -coverage all -covdut axi_dma_top -covtest directed_baseline -f ../../filelists/dma_top_sva.f -top tb_axi_dma_top -l ../../sim/axi_dma_top_coverage.log )&&(./xcelium.d/env.d/env.history.28Dec2026_18_48_27)

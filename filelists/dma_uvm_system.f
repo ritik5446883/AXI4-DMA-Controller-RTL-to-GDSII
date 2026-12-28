@@ -1,0 +1,16 @@
+../../rtl/dma_burst_generator.sv
+../../rtl/sync_fifo.sv
+../../rtl/axi_lite_slave.sv
+../../rtl/dma_registers.sv
+../../rtl/axi_read_engine.sv
+../../rtl/axi_write_engine.sv
+../../rtl/dma_control.sv
+../../rtl/dma_interrupt.sv
+../../rtl/axi_dma_top.sv
+../../interfaces/axi_lite_if.sv
+../../interfaces/dma_system_if.sv
+../../tb/models/axi_memory_model.sv
+../../tb/uvm/dma_uvm_pkg.sv
+../../tb/uvm/dma_system_uvm_pkg.sv
+../../tb/uvm/tb_dma_uvm_system.sv
+../../assertions/dma_protocol_sva.sv

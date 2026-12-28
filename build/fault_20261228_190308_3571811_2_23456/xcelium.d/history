@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(28Dec2026:19:03:25):( xrun -sv -access +rwc -svseed 23456 -coverage all -covtest fault_seed_23456 -f ../../filelists/dma_fault.f -top tb_axi_dma_fault -l /data/BC/buser24/axi4_dma_controller/regression/fault_20261228_190308_3571811/seed_2_23456.log )&&(./xcelium.d/env.d/env.history.28Dec2026_19_03_25)

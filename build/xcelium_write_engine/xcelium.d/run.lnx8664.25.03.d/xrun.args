@@ -1,0 +1,13 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-sv
+-access
++rwc
+../../rtl/axi_write_engine.sv
+../../tb/directed/tb_axi_write_engine.sv
+-top
+tb_axi_write_engine
+-l
+../../sim/axi_write_engine.log

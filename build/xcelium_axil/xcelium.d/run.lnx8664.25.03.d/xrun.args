@@ -1,0 +1,13 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-sv
+-access
++rwc
+../../rtl/axi_lite_slave.sv
+../../tb/directed/tb_axi_lite_slave.sv
+-top
+tb_axi_lite_slave
+-l
+../../sim/axi_lite_slave.log

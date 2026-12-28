@@ -1,0 +1,6 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(28Dec2026:20:22:44):( xrun -sv -uvm -access +rwc -f ../../filelists/dma_uvm.f -top tb_dma_uvm +UVM_TESTNAME=dma_axil_smoke_test +UVM_VERBOSITY=UVM_LOW -l ../../sim/dma_uvm_smoke.log )&&(./xcelium.d/env.d/env.history.28Dec2026_20_22_44)
+s2::(28Dec2026:20:25:15):( xrun -sv -uvm -access +rwc -f ../../filelists/dma_uvm.f -top tb_dma_uvm +UVM_TESTNAME=dma_axil_smoke_test +UVM_VERBOSITY=UVM_LOW -l ../../sim/dma_uvm_smoke.log )&&(./xcelium.d/env.d/env.history.28Dec2026_20_25_15)

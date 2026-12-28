@@ -1,0 +1,49 @@
+
+# Generated simulation and build files
+build/
+sim/
+regression/
+xcelium.d/
+xrun.history
+*.shm/
+*.vcd
+*.vpd
+*.fsdb
+*.log
+
+# Technology-dependent and proprietary files
+physical/db/
+physical/inputs/
+physical/outputs/
+*.lef
+*.tlef
+*.lib
+*.lib.gz
+*.gds
+*.gds.gz
+*.gdsii
+*.oas
+*.spef
+*.sdf
+*.enc
+*.enc.dat/
+*.tch
+qrcTechFile
+
+# Generated reports and coverage databases
+reports/
+cov_work/
+*.ucd
+*.ucm
+
+# Credentials and private configuration
+.env
+*.pem
+*.key
+
+# Temporary files and archives
+*.tmp
+*.swp
+*.tar.gz
+*.zip
+__pycache__/

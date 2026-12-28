@@ -1,0 +1,13 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-sv
+-access
++rwc
+../../rtl/dma_registers.sv
+../../tb/directed/tb_dma_registers.sv
+-top
+tb_dma_registers
+-l
+../../sim/dma_registers.log

@@ -1,0 +1,23 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-sv
+-uvm
+-access
++rwc
+-timescale
+1ns/1ps
+-nospecify
+-notimingchecks
+-v
+/App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/verilog/tcbn28hpcplusbwp30p140_110a/tcbn28hpcplusbwp30p140.v
+/data/BC/buser24/axi4_dma_controller/synthesis/netlist/axi_dma_top_mapped.v
+-f
+../../filelists/dma_gls_system.f
+-top
+tb_dma_uvm_system
++UVM_TESTNAME=dma_system_test
++UVM_VERBOSITY=UVM_LOW
+-l
+/data/BC/buser24/axi4_dma_controller/sim/gls_100mhz.log
