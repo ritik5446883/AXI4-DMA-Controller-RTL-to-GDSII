@@ -1,3 +1,0 @@
-define LIB_MAP ( $LIB_MAP \
-, ../../../../../../../../../App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/verilog/tcbn28hpcplusbwp30p140_110a/tcbn28hpcplusbwp30p140.v => tcbn28hpcplusbwp30p140 \
-)

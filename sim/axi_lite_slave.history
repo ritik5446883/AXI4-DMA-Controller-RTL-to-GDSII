@@ -1,2 +1,0 @@
-#e1(28Dec2026:16:54:18): source ./xcelium.d/env.d/env.history.28Dec2026_16_54_18
-s1(28Dec2026:16:54:18):  xrun -sv -access +rwc ../../rtl/axi_lite_slave.sv ../../tb/directed/tb_axi_lite_slave.sv -top tb_axi_lite_slave -l ../../sim/axi_lite_slave.log 

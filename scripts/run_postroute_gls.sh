@@ -8,9 +8,19 @@ BUILD="$ROOT/build/xcelium_dma_postroute"
 
 mkdir -p "$BUILD" "$ROOT/sim"
 
-XRUN="/App/Cadence/XCELIUM2503/tools/bin/xrun"
+XRUN="${XRUN:-xrun}"
 
-CELL_MODEL="/App/MuseTSMC28/HPCIP28/28HPC+IP/STD_CELL/9T/TSMCHOME/digital/Front_End/verilog/tcbn28hpcplusbwp30p140_110a/tcbn28hpcplusbwp30p140.v"
+CELL_MODEL="${GLS_CELL_LIB:-}"
+
+if [[ -z "$CELL_MODEL" || ! -r "$CELL_MODEL" ]]; then
+    echo "ERROR: Configure GLS_CELL_LIB with an authorized cell simulation model"
+    exit 1
+fi
+
+if ! command -v "$XRUN" >/dev/null 2>&1; then
+    echo "ERROR: xrun not available; configure XRUN or PATH"
+    exit 1
+fi
 
 NETLIST="$ROOT/physical/outputs/axi_dma_top_pnr.v"
 

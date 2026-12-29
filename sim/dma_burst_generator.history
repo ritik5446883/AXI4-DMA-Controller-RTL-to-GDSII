@@ -1,4 +1,0 @@
-#e1(28Dec2026:16:44:09): source ./xcelium.d/env.d/env.history.28Dec2026_16_44_09
-s1(28Dec2026:16:44:09):  xrun -sv -access +rwc rtl/dma_burst_generator.sv tb/directed/tb_dma_burst_generator.sv -top tb_dma_burst_generator -l sim/dma_burst_generator.log 
-#e2(28Dec2026:16:45:20): source ./xcelium.d/env.d/env.history.28Dec2026_16_45_20
-s2(28Dec2026:16:45:20):  xrun -sv -access +rwc rtl/dma_burst_generator.sv tb/directed/tb_dma_burst_generator.sv -top tb_dma_burst_generator -l sim/dma_burst_generator.log 

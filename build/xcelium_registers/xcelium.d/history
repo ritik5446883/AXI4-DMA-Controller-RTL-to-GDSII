@@ -1,5 +1,0 @@
-//
-// File created by:  xrun
-// Do not modify this file
-
-s1::(28Dec2026:17:46:49):( xrun -sv -access +rwc ../../rtl/dma_registers.sv ../../tb/directed/tb_dma_registers.sv -top tb_dma_registers -l ../../sim/dma_registers.log )&&(./xcelium.d/env.d/env.history.28Dec2026_17_46_49)

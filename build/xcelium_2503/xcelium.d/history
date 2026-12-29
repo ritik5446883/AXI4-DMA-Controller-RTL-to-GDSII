@@ -1,5 +1,0 @@
-//
-// File created by:  xrun
-// Do not modify this file
-
-s1::(28Dec2026:16:47:05):( xrun -sv -access +rwc ../../rtl/dma_burst_generator.sv ../../tb/directed/tb_dma_burst_generator.sv -top tb_dma_burst_generator -l ../../sim/dma_burst_generator_2503.log )&&(./xcelium.d/env.d/env.history.28Dec2026_16_47_05)

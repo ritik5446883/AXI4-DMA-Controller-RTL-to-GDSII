@@ -37,7 +37,7 @@ BUILD="$ROOT/build/xcelium_gls_$TAG"
 
 LOG="$ROOT/sim/gls_$TAG.log"
 
-mkdir -p "$BUILD"
+mkdir -p "$BUILD" "$ROOT/sim"
 
 cd "$BUILD" || exit 1
 

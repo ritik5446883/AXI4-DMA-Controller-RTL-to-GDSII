@@ -1,5 +1,0 @@
-//
-// File created by:  xrun
-// Do not modify this file
-
-s1::(28Dec2026:21:12:46):( xrun -sv -uvm -access +rwc -f ../../filelists/dma_uvm_perf.f -top tb_dma_uvm_perf +UVM_TESTNAME=dma_perf_test +UVM_VERBOSITY=UVM_LOW -l ../../sim/dma_uvm_perf.log )&&(./xcelium.d/env.d/env.history.28Dec2026_21_12_46)

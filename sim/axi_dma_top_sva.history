@@ -1,2 +1,0 @@
-#e1(28Dec2026:18:44:40): source ./xcelium.d/env.d/env.history.28Dec2026_18_44_40
-s1(28Dec2026:18:44:40):  xrun -sv -access +rwc -f ../../filelists/dma_top_sva.f -top tb_axi_dma_top -l ../../sim/axi_dma_top_sva.log 

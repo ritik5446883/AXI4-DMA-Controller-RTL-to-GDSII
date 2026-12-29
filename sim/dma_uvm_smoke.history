@@ -1,4 +1,0 @@
-#e1(28Dec2026:20:22:44): source ./xcelium.d/env.d/env.history.28Dec2026_20_22_44
-s1(28Dec2026:20:22:44):  xrun -sv -uvm -access +rwc -f ../../filelists/dma_uvm.f -top tb_dma_uvm +UVM_TESTNAME=dma_axil_smoke_test +UVM_VERBOSITY=UVM_LOW -l ../../sim/dma_uvm_smoke.log 
-#e2(28Dec2026:20:25:15): source ./xcelium.d/env.d/env.history.28Dec2026_20_25_15
-s2(28Dec2026:20:25:15):  xrun -sv -uvm -access +rwc -f ../../filelists/dma_uvm.f -top tb_dma_uvm +UVM_TESTNAME=dma_axil_smoke_test +UVM_VERBOSITY=UVM_LOW -l ../../sim/dma_uvm_smoke.log 

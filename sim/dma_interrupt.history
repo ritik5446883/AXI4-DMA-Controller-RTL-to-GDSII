@@ -1,2 +1,0 @@
-#e1(28Dec2026:18:14:51): source ./xcelium.d/env.d/env.history.28Dec2026_18_14_51
-s1(28Dec2026:18:14:51):  xrun -sv -access +rwc ../../rtl/dma_registers.sv ../../rtl/dma_interrupt.sv ../../tb/directed/tb_dma_interrupt.sv -top tb_dma_interrupt -l ../../sim/dma_interrupt.log 

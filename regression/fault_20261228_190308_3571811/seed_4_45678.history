@@ -1,2 +1,0 @@
-#e1(28Dec2026:19:04:03): source ./xcelium.d/env.d/env.history.28Dec2026_19_04_03
-s1(28Dec2026:19:04:03):  xrun -sv -access +rwc -svseed 45678 -coverage all -covtest fault_seed_45678 -f ../../filelists/dma_fault.f -top tb_axi_dma_fault -l /data/BC/buser24/axi4_dma_controller/regression/fault_20261228_190308_3571811/seed_4_45678.log 

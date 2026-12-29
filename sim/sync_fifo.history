@@ -1,2 +1,0 @@
-#e1(28Dec2026:16:49:53): source ./xcelium.d/env.d/env.history.28Dec2026_16_49_53
-s1(28Dec2026:16:49:53):  xrun -sv -access +rwc ../../rtl/sync_fifo.sv ../../tb/directed/tb_sync_fifo.sv -top tb_sync_fifo -l ../../sim/sync_fifo.log 

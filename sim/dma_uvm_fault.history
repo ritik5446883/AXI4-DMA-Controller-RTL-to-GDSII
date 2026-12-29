@@ -1,2 +1,0 @@
-#e1(28Dec2026:20:39:02): source ./xcelium.d/env.d/env.history.28Dec2026_20_39_02
-s1(28Dec2026:20:39:02):  xrun -sv -uvm -access +rwc -svseed 12345 -coverage all -covtest uvm_fault_12345 -f ../../filelists/dma_uvm_fault.f -top tb_dma_uvm_fault +UVM_TESTNAME=dma_uvm_fault_test +UVM_VERBOSITY=UVM_LOW -l ../../sim/dma_uvm_fault.log 

@@ -1,2 +1,0 @@
-#e1(28Dec2026:18:01:49): source ./xcelium.d/env.d/env.history.28Dec2026_18_01_49
-s1(28Dec2026:18:01:49):  xrun -sv -access +rwc ../../rtl/axi_write_engine.sv ../../tb/directed/tb_axi_write_engine.sv -top tb_axi_write_engine -l ../../sim/axi_write_engine.log 

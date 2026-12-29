@@ -75,7 +75,7 @@ Measured using a 100 MHz RTL simulation clock.
 - Approximately 3.88x throughput improvement
   using 16-beat bursts versus single-beat transfers
 
-### Generated Deliverables
+### Generated Deliverables (recorded local implementation)
 
 - axi_dma_top.gds
 - axi_dma_top.def
@@ -86,8 +86,9 @@ Measured using a 100 MHz RTL simulation clock.
 
 ### Final PPA Reports
 
-See reports/final/area.rpt and reports/final/power.rpt
-for post-layout area and estimated power.
+The recorded final tool reports listed 5,047.056 µm² total instance area (4,164 non-filler instances) and 6.907669 mW estimated power. See [the curated implementation summary](results/implementation_summary.md) for the reported timing and scope. Raw tool outputs and technology-dependent artifacts are excluded from the current repository file tree.
+
+The deliverables above were generated locally; they are not redistributed with the current source tree.
 
 ### Tools
 
